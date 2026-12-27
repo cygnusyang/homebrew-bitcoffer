@@ -1,6 +1,6 @@
 cask "bitcoffer" do
-  version "2.30.1"
-  sha256 "02fd04f831e1aa5fb2651e1df58a093c6b1e9a5f4ae7aba0dc0848ba8cda3156"
+  version "2.30.2"
+  sha256 "e1a8b4de74f50f208ebde53133526854b3763820e7d8c2e1591f44f58a4a7bee"
 
   # 产物仓（2026-11-03 源码私有化）：源码仓转 private 后其 Release 资产不服务
   # 匿名请求，cask 从私有仓下载会 404，故产物迁独立公开仓。
